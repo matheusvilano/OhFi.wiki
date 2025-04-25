@@ -1,5 +1,3 @@
-# Lony OhFi
-
 OhFi is a Wwise effect plugin capable of Bitcrushing and Downsampling.
 
 ## Supported Versions
